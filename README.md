@@ -206,11 +206,6 @@ My primary interests include **Large Language Models (LLMs), Retrieval-Augmented
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/jaber10000?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
-  </a>
-</p>
 ---
 
 <div align="center">
