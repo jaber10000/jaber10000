@@ -1,5 +1,7 @@
 
 
+<div align="center">
+
 # Md. Abdullah Al Jaber
 
 ### AI Engineer | Machine Learning | Generative AI | Intelligent Automation
@@ -9,6 +11,8 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-42B8A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaber-portfolio.web.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8996A5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdullah-al-jaber-699a1a266/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-42B8A5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaber15-4458@diu.edu.bd)
+
+</div>
 
 ---
 
