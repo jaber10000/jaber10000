@@ -85,95 +85,132 @@ My primary interests include **Large Language Models (LLMs), Retrieval-Augmented
 `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Power BI` · `Streamlit` · `Data Visualization` · `Exploratory Data Analysis`
 
 ---
-
 ## 🚀 Featured Projects
 
-### 🛒 NEXORA | Full-Stack E-commerce Platform
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 NEXORA | E-commerce Platform</h3>
+      <p>
+        A modern full-stack e-commerce platform designed for the Bangladesh market,
+        featuring product browsing, shopping cart, order management,
+        loyalty points, coupons, recommendations, and admin analytics.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Product Search & Category Management</li>
+        <li>Shopping Cart & Order Management</li>
+        <li>Loyalty Points & Coupon System</li>
+        <li>Admin Analytics Dashboard</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        Next.js · React · TypeScript · Tailwind CSS · FastAPI · PostgreSQL
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Shurokkha | Safety App</h3>
+      <p>
+        A Bangladesh-focused mobile application designed to improve
+        access to emergency assistance, safety resources, and
+        essential information through an accessible interface.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Emergency SOS & Hotline Information</li>
+        <li>Offline-First Functionality</li>
+        <li>Location-Based Safety Features</li>
+        <li>Bangla-English User Experience</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        Flutter · Dart · SQLite · Geolocation
+      </p>
+    </td>
+  </tr>
 
-A modern, multi-category e-commerce platform designed for the Bangladesh market.
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 CareerForge | Resume & Portfolio SaaS</h3>
+      <p>
+        A career development SaaS platform concept designed to help
+        students and professionals create resumes and personal
+        portfolio websites through customizable templates.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Professional Resume Builder</li>
+        <li>Customizable Portfolio Templates</li>
+        <li>User Authentication & Dashboard</li>
+        <li>Structured Profile Management</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        Next.js · TypeScript · Tailwind CSS · Supabase
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 University PDF Assistant | RAG</h3>
+      <p>
+        An AI-powered document question-answering application
+        that enables users to upload academic PDFs and retrieve
+        relevant information using natural-language queries.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>PDF Processing & Text Extraction</li>
+        <li>Semantic Search with Embeddings</li>
+        <li>Retrieval-Augmented Generation</li>
+        <li>Context-Aware Question Answering</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        Python · LangChain · FAISS · Gemini · Streamlit
+      </p>
+    </td>
+  </tr>
 
-**Key Features:**
-- Product browsing, search, and category management
-- Shopping cart and order management
-- Recently viewed products and personalized recommendations
-- Customer loyalty points and coupon management
-- Admin dashboard with business analytics
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Student Management Platform</h3>
+      <p>
+        A web-based student management application designed
+        to organize academic information and student records
+        through a modern, interactive dashboard.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Student Information Management</li>
+        <li>Academic Record Organization</li>
+        <li>Interactive Dashboard</li>
+        <li>Responsive User Interface</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        React · JavaScript · CSS
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ n8n | Contact Automation</h3>
+      <p>
+        An intelligent automation workflow connecting website
+        contact forms with external services to streamline
+        communication and contact data management.
+      </p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Webhook-Based Form Integration</li>
+        <li>Automated Data Collection</li>
+        <li>Google Sheets Integration</li>
+        <li>Email Notification Automation</li>
+      </ul>
+      <p><b>Tech Stack:</b><br/>
+        n8n · Webhooks · Google Sheets · Gmail
+      </p>
+    </td>
+  </tr>
+</table>
 
-**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `PostgreSQL`
-
----
-
-### 🛡️ Shurokkha | Safety & Emergency Assistance App
-
-A Bangladesh-focused mobile application designed to improve access to essential safety resources and emergency assistance.
-
-**Key Features:**
-- Emergency SOS and important hotline information
-- Offline-first access to essential resources
-- Location-based safety features
-- Bilingual Bangla-English user experience
-- Mobile-friendly and accessible interface
-
-**Tech Stack:** `Flutter` `Dart` `SQLite` `Geolocation`
-
----
-
-### 💼 CareerForge | Resume & Portfolio Builder SaaS
-
-A web-based SaaS platform concept designed to help students and professionals create resumes and personal portfolio websites.
-
-**Key Features:**
-- Professional resume builder
-- Customizable portfolio templates
-- Structured profile and portfolio management
-- User authentication and dashboard
-- Scalable architecture for future AI-powered career tools
-
-**Tech Stack:** `Next.js` `TypeScript` `Tailwind CSS` `Supabase`
-
----
-
-### 📚 University PDF Assistant | AI-Powered RAG Application
-
-An intelligent document question-answering system that allows users to interact with academic PDF documents using natural-language queries.
-
-**Key Features:**
-- PDF document processing and text extraction
-- Semantic search using vector embeddings
-- Retrieval-Augmented Generation pipeline
-- Context-aware question answering
-- Interactive Streamlit interface
-
-**Tech Stack:** `Python` `LangChain` `FAISS` `Google Gemini` `Streamlit`
-
----
-
-### 🎓 Student Management Platform
-
-A web-based student management application designed to organize academic information through an intuitive dashboard.
-
-**Key Features:**
-- Student information management
-- Academic record organization
-- Interactive dashboard
-- Responsive user interface
-
-**Tech Stack:** `React` `JavaScript` `CSS`
-
----
-
-### ⚙️ n8n Contact Automation | Workflow Automation
-
-An automated workflow that connects website contact forms with external services to simplify communication and data management.
-
-**Key Features:**
-- Webhook-based form integration
-- Automated contact data collection
-- Google Sheets integration
-- Email notification automation
-
-**Tech Stack:** `n8n` `Webhooks` `Google Sheets` `Gmail`
-
+<p align="center">
+  <a href="https://github.com/jaber10000?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
+  </a>
+</p>
 ---
 
 <div align="center">
