@@ -79,72 +79,76 @@ My interests include Machine Learning, Deep Learning, Computer Vision, NLP, Gene
 
 
 
-
-
 ## 🚀 Featured Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### 🛒 NEXORA – Full-Stack E-commerce
+### 🛒 NEXORA — Full-Stack E-commerce Platform
 
-A multi-category e-commerce platform focused on the Bangladesh market, featuring product management, shopping cart, order management, loyalty points, coupons, and admin analytics.
+A multi-category e-commerce platform built for the Bangladesh market. Includes product browsing, shopping cart, order management, recently viewed products, loyalty points, coupon management, recommendations, and an admin analytics dashboard.
 
-**Tech:** Next.js · React · TypeScript · FastAPI · Python · PostgreSQL
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL
 
-\</td>
-\<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-### 🛡️ Shurokkha – Safety & Emergency App
+### 🛡️ Shurokkha — Safety & Emergency App
 
-A Bangladesh-focused Flutter application designed to provide accessible safety information and emergency support, with offline-first functionality.
+A Bangladesh-focused mobile application designed to make essential safety information and emergency support accessible. Focuses on offline-first functionality, emergency resources, location-based services, and a bilingual Bangla-English experience.
 
-**Tech:** Flutter · Dart · SQLite · Geolocation
+**Tech Stack:** Flutter · Dart · SQLite · Geolocation
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-### 💼 CareerForge – Resume & Portfolio Builder
+### 💼 CareerForge — Resume & Portfolio Builder SaaS
 
-A SaaS platform concept for building professional resumes and personal portfolios through customizable templates and a structured editing experience.
+A SaaS platform concept for creating professional resumes and personal portfolios. Focuses on customizable templates, structured portfolio editing, resume building, and a scalable foundation for future features.
 
-**Tech:** Next.js · TypeScript · Tailwind CSS · Supabase
+**Tech Stack:** Next.js · TypeScript · Tailwind CSS · Supabase
 
-\</td>
-\<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-### 📚 University PDF Assistant – RAG Application
+### 📚 University PDF Assistant — AI-powered RAG Application
 
-An AI-powered document assistant that allows users to upload academic PDFs and ask questions using Retrieval-Augmented Generation.
+An AI-powered document question-answering application that allows users to upload academic PDFs and retrieve relevant information through natural-language queries using Retrieval-Augmented Generation.
 
-**Tech:** Python · Streamlit · LangChain · FAISS · Gemini API
+**Tech Stack:** Python · Streamlit · LangChain · FAISS · Gemini API
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 🎓 Student Management Platform
 
-A student-focused management dashboard designed to organize academic information and provide a structured interface for managing student records.
+A web-based student management interface designed to organize student information and academic records through an interactive dashboard. Focuses on structured data presentation and a user-friendly management experience.
 
-**Tech:** React · JavaScript · CSS
+**Tech Stack:** React · JavaScript · CSS
 
-\</td>
-\<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### ⚙️ n8n Contact Automation
 
-An automated workflow for handling contact submissions and connecting webhooks with external services to streamline communication.
+An automated contact-handling workflow that connects web forms with external services. Uses webhook-based integrations to streamline contact data collection and communication.
 
-**Tech:** n8n · Webhooks · Google Sheets · Gmail
+**Tech Stack:** n8n · Webhooks · Google Sheets · Gmail
 
-\</td>
-\</tr>
-\</table>
+    </td>
+  </tr>
+</table>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/jaber10000?tab=repositories](https://github.com/jaber10000?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Projects"/>
-&#x20; \</a>
-\</p>
-
-
+<p align="center">
+  <a href="https://github.com/jaber10000?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
+  </a>
+</p>
 
 ---
 
