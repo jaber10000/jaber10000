@@ -79,115 +79,71 @@ My interests include Machine Learning, Deep Learning, Computer Vision, NLP, Gene
 
 
 
-## ✦ Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
 
-### 🤖 AI Resume Matcher
+## 🚀 Featured Projects
 
-An AI-powered resume analysis application that compares resumes with job descriptions, identifies skill gaps, calculates matching scores, and generates career recommendations.
+\<table> \<tr> \<td width="50%" valign="top">
 
-**Technologies**
+### 🛒 NEXORA – Full-Stack E-commerce
 
-`Python` `Streamlit` `LangChain` `Sentence Transformers`
+A multi-category e-commerce platform focused on the Bangladesh market, featuring product management, shopping cart, order management, loyalty points, coupons, and admin analytics.
 
-</td>
-<td width="50%" valign="top">
+**Tech:** Next.js · React · TypeScript · FastAPI · Python · PostgreSQL
 
-### 📚 University PDF Assistant
+\</td>
+\<td width="50%" valign="top">
 
-A RAG-powered document assistant that retrieves relevant information from uploaded university PDFs and generates context-aware answers.
+### 🛡️ Shurokkha – Safety & Emergency App
 
-**Technologies**
+A Bangladesh-focused Flutter application designed to provide accessible safety information and emergency support, with offline-first functionality.
 
-`Python` `LangChain` `FAISS` `Gemini API`
+**Tech:** Flutter · Dart · SQLite · Geolocation
 
-</td>
-</tr>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-<tr>
-<td width="50%" valign="top">
+### 💼 CareerForge – Resume & Portfolio Builder
 
-### 📰 Bangla News Q&A Bot
+A SaaS platform concept for building professional resumes and personal portfolios through customizable templates and a structured editing experience.
 
-A retrieval-augmented question-answering system that searches Bangla news articles and provides answers based on retrieved context.
+**Tech:** Next.js · TypeScript · Tailwind CSS · Supabase
 
-**Technologies**
+\</td>
+\<td width="50%" valign="top">
 
-`NLP` `LangChain` `FAISS`
+### 📚 University PDF Assistant – RAG Application
 
-</td>
-<td width="50%" valign="top">
+An AI-powered document assistant that allows users to upload academic PDFs and ask questions using Retrieval-Augmented Generation.
 
-### 💰 ExpenseFlow
+**Tech:** Python · Streamlit · LangChain · FAISS · Gemini API
 
-A full-stack personal finance application featuring income and expense tracking, transaction management, analytics, savings insights, and JWT authentication.
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-**Technologies**
+### 🎓 Student Management Platform
 
-`React` `FastAPI` `PostgreSQL` `JWT`
+A student-focused management dashboard designed to organize academic information and provide a structured interface for managing student records.
 
-</td>
-</tr>
+**Tech:** React · JavaScript · CSS
 
-<tr>
-<td width="50%" valign="top">
-
-### ✅ Task Manager
-
-A full-stack task management application with authentication, CRUD operations, recurring tasks, calendar view, and productivity insights.
-
-**Technologies**
-
-`React` `FastAPI` `JWT`
-
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### ⚙️ n8n Contact Automation
 
-An automated contact management workflow with validation, category-based routing, Google Sheets logging, Telegram notifications, and Gmail auto-replies.
+An automated workflow for handling contact submissions and connecting webhooks with external services to streamline communication.
 
-**Technologies**
+**Tech:** n8n · Webhooks · Google Sheets · Gmail
 
-`n8n` `Webhooks` `Google Sheets` `Telegram` `Gmail`
+\</td>
+\</tr>
+\</table>
 
-</td>
-</tr>
+\<p align="center">
+&#x20; \<a href="[https://github.com/jaber10000?tab=repositories](https://github.com/jaber10000?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Projects"/>
+&#x20; \</a>
+\</p>
 
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Power BI Sales Dashboard
-
-An interactive dashboard analyzing sales performance across locations, teams, and sales representatives with key business metrics.
-
-**Technologies**
-
-`Power BI` `Data Analytics`
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ Computer Vision & NLP
-
-Practical projects involving CNN-based image classification, OCR-based text extraction, and sentiment analysis using deployed text classification models.
-
-**Technologies**
-
-`TensorFlow` `OpenCV` `Hugging Face`
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/jaber10000?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-42B8A5?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
 
 
 ---
