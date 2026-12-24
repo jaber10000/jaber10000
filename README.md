@@ -1,348 +1,175 @@
-<!-- ================= PROFILE HEADER ================= -->
-
 <div align="center">
 
-  <h1>Hi, I'm Md. Abdullah Al Jaber 👋</h1>
+# Md. Abdullah Al Jaber
 
-  <h3>AI/ML Engineer | Computer Vision | Full-Stack Developer</h3>
+### AI Engineer · Machine Learning · Generative AI · Intelligent Automation
 
-  <p>
-    <a href="https://github.com/jaber10000">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-    <a href="https://www.linkedin.com/in/md-abdullah-al-jaber-699a1a266/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://jaber-portfolio.web.app/">
-      <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="mailto:jaber15-4458@diu.edu.bd">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-
-</div>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-<h2 align="center">👨‍💻 About Me</h2>
-
-<p align="center">
-  I'm a Computer Science and Engineering graduate from
-  <b>Daffodil International University</b>, passionate about building
-  practical AI-powered applications, computer vision solutions,
-  intelligent automation workflows, and full-stack web applications.
+<p>
+  <em>Building practical AI systems, thoughtful software, and useful things for real-world problems.</em>
 </p>
-
-<p align="center">
-  My project experience spans <b>Machine Learning, Deep Learning, NLP,
-  Generative AI, RAG, Computer Vision, n8n Automation, and Full-Stack Development.</b>
-  I enjoy solving real-world problems through experimentation,
-  continuous learning, and building useful software.
-</p>
-
-<div align="center">
-
-| 🚀 Currently Exploring | 🧠 AI / ML | 🤖 LLM & RAG |
-|:---:|:---:|:---:|
-| Generative AI, Computer Vision & Automation | TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV | LangChain, FAISS, Hugging Face, Gemini API |
-
-| ⚙️ Workflow Automation | 🌐 Web Development | 📊 Data & Databases |
-|:---:|:---:|:---:|
-| n8n, Webhooks, Google Sheets, Gmail, Telegram | React, Next.js, TypeScript, FastAPI, Flask | Python, SQL, PostgreSQL, Pandas, NumPy, Power BI |
-
-</div>
-
-<p align="center">
-  🏆 <b>Achievement:</b> 2nd Place — University-wide Data Science Contest at DIU
-</p>
-
----
-
-<!-- ================= TECHNICAL SKILLS ================= -->
-
-<h2 align="center">🛠️ Technical Skills</h2>
-
-<div align="center">
-
-<h3>🤖 AI & Machine Learning</h3>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-
-<h3>🧠 Generative AI & Automation</h3>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-
-<h3>🌐 Web Development</h3>
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-
-<h3>📊 Data, Databases & Tools</h3>
-
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-
-</div>
-
----
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🤖 AI Resume Matcher</h3>
-
-<p align="center">
-An AI-powered resume analyzer that compares resumes with job descriptions, calculates matching scores, identifies skill gaps, and generates career recommendations.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/Sentence_Transformers-3776AB?style=flat-square"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">📚 University PDF Assistant</h3>
-
-<p align="center">
-A RAG-based document assistant that retrieves relevant information from uploaded PDFs and generates context-aware answers.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">📰 Bangla News Q&A Bot</h3>
-
-<p align="center">
-A retrieval-augmented question-answering system that retrieves relevant context from Bangla news articles to answer user questions.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/NLP-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">💰 ExpenseFlow</h3>
-
-<p align="center">
-A full-stack personal finance application featuring income and expense tracking, transaction management, analytics, savings insights, multi-currency support, and JWT authentication.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">✅ Task Manager</h3>
-
-<p align="center">
-A full-stack task management application with authentication, CRUD operations, recurring tasks, calendar view, and productivity insights.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">⚙️ n8n Contact Automation</h3>
-
-<p align="center">
-Automated contact workflows featuring category-based routing, validation, Google Sheets logging, Telegram notifications, and Gmail auto-replies.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Webhooks-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">📊 Power BI Sales Dashboard</h3>
-
-<p align="center">
-An interactive dashboard analyzing sales performance by location, team, and sales representative, with key metrics for performance monitoring.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Data_Analytics-217346?style=flat-square"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">👁️ Computer Vision & NLP</h3>
-
-<p align="center">
-Projects covering CNN image classification, OCR-based image-to-text extraction, and sentiment analysis with deployed text classification models.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/jaber10000?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects"/>
-</a>
-
-</div>
-
----
-
-<!-- ================= RESEARCH ================= -->
-
-<h2 align="center">🔬 Research & Academic Work</h2>
-
-<div align="center">
-
-| Research Area | Focus |
-|:---:|:---|
-| 🧠 Brain Tumor Segmentation | Privacy-preserving federated transfer learning using U-Net and Transformer-based architectures |
-| 📰 Bangla Fake News Detection | BERT, XLM-RoBERTa, BanglaBERT, BiLSTM, and explainability |
-| 🩺 Pancreatic Malignancy Detection | Federated learning, ANN, and FedAvg |
-| 🧬 Leukemia Classification | ResNet18, VGG16, ensemble learning, and explainable AI |
-| 🏥 Colorectal Cancer Detection | Privacy-preserving federated learning using deep learning and FedAvg |
-
-</div>
-
----
-
-<!-- ================= ACHIEVEMENTS ================= -->
-
-<h2 align="center">🏆 Achievements & Activities</h2>
-
-<div align="center">
-
-| Achievement | Details |
-|:---:|:---|
-| 🥈 Data Science Contest | 2nd place in a university-wide competition at Daffodil International University |
-| 📊 ML Competitions | Participated in national and university-level Data Science and ML competitions |
-| 🧪 Kaggle | Practiced data preprocessing, feature engineering, and predictive modeling |
-| 🤝 Peer Mentoring | Shared knowledge on Python, Machine Learning, and research fundamentals |
-
-</div>
-
----
-
-<!-- ================= GITHUB STATS ================= -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaber10000&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaber10000&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-
-  <br/><br/>
-
-  <img src="https://streak-stats.demolab.com/?user=jaber10000&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-  <br/><br/>
-
-  <img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaber10000&theme=tokyonight"
-  alt="GitHub Profile Summary"
-  width="100%"
-/>
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">
-I'm interested in AI/ML Engineering, Computer Vision, Generative AI,
-workflow automation, and full-stack development.
-</p>
-
-<div align="center">
 
 <a href="https://jaber-portfolio.web.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20website-C9A46A?style=flat-square&logo=googlechrome&logoColor=17181B" alt="Portfolio"/>
 </a>
-
 <a href="https://www.linkedin.com/in/md-abdullah-al-jaber-699a1a266/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-8FA3B8?style=flat-square&logo=linkedin&logoColor=101113" alt="LinkedIn"/>
+</a>
+<a href="mailto:jaber15-4458@diu.edu.bd">
+  <img src="https://img.shields.io/badge/Email-Say%20hello-C9A46A?style=flat-square&logo=gmail&logoColor=17181B" alt="Email"/>
+</a>
+<a href="https://github.com/jaber10000">
+  <img src="https://img.shields.io/badge/GitHub-jaber10000-34363A?style=flat-square&logo=github&logoColor=EDE9E1" alt="GitHub"/>
 </a>
 
-<a href="mailto:jaber15-4458@diu.edu.bd">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0F10&height=2&section=header" width="72%" alt=""/>
+
+</div>
+
+## ✦ A little about me
+
+I'm a Computer Science and Engineering graduate from **Daffodil International University**. I enjoy taking ideas from a rough concept to a working application — especially where AI, data, and software engineering meet.
+
+My work and learning span **Machine Learning, Deep Learning, Computer Vision, NLP, Generative AI, RAG, workflow automation, and full-stack development**. I care about building things that are understandable, useful, and grounded in real problems — not just demos that look good.
+
+- 🎓 CSE graduate, Daffodil International University
+- 🧠 Exploring practical AI engineering, LLM applications, and retrieval systems
+- ⚙️ Building workflow automations with n8n, APIs, and webhooks
+- 🏆 **2nd Place** — University-wide Data Science Contest at DIU
+- 🌱 Always learning, experimenting, and shipping projects
+
+## ✦ What I work with
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🤖 AI & Machine Learning</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" alt="Python, TensorFlow, PyTorch, OpenCV"/><br/><br/>
+      <sub>Scikit-learn · Keras · Hugging Face · Pandas · NumPy</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>🪄 Generative AI & Automation</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=langchain" alt="LangChain"/><br/><br/>
+      <sub>LangChain · FAISS · Gemini API · RAG · n8n · Webhooks · Streamlit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🌐 Web & Backend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,fastapi,flask" alt="React, Next.js, TypeScript, FastAPI, Flask"/><br/><br/>
+      <sub>JavaScript · HTML · CSS · REST APIs</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>📊 Data & Developer Tools</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode" alt="PostgreSQL, MySQL, Git, GitHub, VS Code"/><br/><br/>
+      <sub>SQL · Power BI · Excel · Docker</sub>
+    </td>
+  </tr>
+</table>
+
+## ✦ Selected projects
+
+A selection of projects across AI, automation, data, and full-stack development.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Resume Matcher</h3>
+      <p>Analyzes a resume against a job description, estimates the match, highlights skill gaps, and provides career-focused suggestions.</p>
+      <sub><strong>Stack:</strong> Streamlit · LangChain · Sentence Transformers</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 University PDF Assistant</h3>
+      <p>A retrieval-augmented assistant that searches uploaded university documents and answers questions using relevant document context.</p>
+      <sub><strong>Stack:</strong> Python · LangChain · FAISS · Gemini API</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📰 Bangla News Q&amp;A Bot</h3>
+      <p>A Bangla question-answering prototype that retrieves relevant passages from news articles to ground its responses in source content.</p>
+      <sub><strong>Stack:</strong> NLP · LangChain · FAISS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 ExpenseFlow</h3>
+      <p>A personal finance application for tracking income and expenses, managing transactions, viewing analytics, and exploring savings insights.</p>
+      <sub><strong>Stack:</strong> React · FastAPI · PostgreSQL · JWT</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✅ Task Manager</h3>
+      <p>A task management app with authentication, task CRUD, recurring tasks, a calendar view, and productivity insights.</p>
+      <sub><strong>Stack:</strong> React · FastAPI · JWT</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ n8n Contact Automation</h3>
+      <p>Automates contact handling with input validation, category-based routing, Google Sheets logging, Telegram notifications, and Gmail replies.</p>
+      <sub><strong>Stack:</strong> n8n · Webhooks · Google Sheets · Telegram · Gmail</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Power BI Sales Dashboard</h3>
+      <p>An interactive sales dashboard for exploring performance by location, team, and sales representative through key business metrics.</p>
+      <sub><strong>Stack:</strong> Power BI · Data Analytics</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ Computer Vision &amp; NLP</h3>
+      <p>Hands-on projects involving CNN image classification, OCR-based text extraction, and sentiment analysis with deployed text classifiers.</p>
+      <sub><strong>Stack:</strong> TensorFlow · OpenCV · Hugging Face</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/jaber10000?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20all%20repositories-C9A46A?style=for-the-badge&logo=github&logoColor=17181B" alt="Explore all repositories"/>
+  </a>
+</p>
+
+## ✦ Research & academic interests
+
+My academic work and exploration have included:
+
+| Area | Focus |
+|:--|:--|
+| Brain Tumor Segmentation | Privacy-preserving federated transfer learning with U-Net and Transformer-based architectures |
+| Bangla Fake News Detection | BERT, XLM-RoBERTa, BanglaBERT, BiLSTM, and explainability |
+| Pancreatic Malignancy Detection | Federated learning, ANN, and FedAvg |
+| Leukemia Classification | ResNet18, VGG16, ensemble learning, and explainable AI |
+| Colorectal Cancer Detection | Privacy-preserving federated learning with deep learning and FedAvg |
+
+## ✦ GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaber10000&show_icons=true&hide_border=true&bg_color=0D0F10&title_color=C9A46A&text_color=EDE9E1&icon_color=9AAE97&ring_color=C9A46A" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaber10000&layout=compact&langs_count=7&hide_border=true&bg_color=0D0F10&title_color=C9A46A&text_color=EDE9E1" alt="Most used languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=jaber10000&hide_border=true&background=0D0F10&ring=C9A46A&fire=C9A46A&currStreakLabel=EDE9E1&sideLabels=BDB8AE&currStreakNum=EDE9E1&sideNums=EDE9E1&dates=8D8980" alt="GitHub contribution streak"/>
+</div>
+
+## ✦ Beyond the code
+
+- 🥈 Placed 2nd in a university-wide Data Science Contest at DIU.
+- 📈 Practiced data preprocessing, feature engineering, and predictive modeling through ML competitions and Kaggle.
+- 🤝 Enjoy sharing what I learn about Python, Machine Learning, and practical development.
+
+## ✦ Let's connect
+
+I'm always happy to connect with people working on **AI engineering, Generative AI, Computer Vision, automation, and useful software products**.
+
+<div align="center">
+
+<a href="https://jaber-portfolio.web.app/"><strong>Portfolio ↗</strong></a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/md-abdullah-al-jaber-699a1a266/"><strong>LinkedIn ↗</strong></a>
+&nbsp; · &nbsp;
+<a href="mailto:jaber15-4458@diu.edu.bd"><strong>Email ↗</strong></a>
 
 <br/><br/>
 
-<i>Building, learning, and improving — one project at a time. ✨</i>
+<sub><em>Made with curiosity, patience, and a little too much coffee. ☕</em></sub>
 
 </div>
