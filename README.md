@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 # Md. Abdullah Al Jaber
@@ -55,7 +54,7 @@ My interests include Machine Learning, Deep Learning, Computer Vision, NLP, Gene
 
 `RAG` · `Embeddings` · `Vector Search` · `LLM Applications` · `AI Agents` · `Webhooks` · `AI Workflows`
 
-### 🌐 Web Development
+### 🌐 Web & Application Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -63,6 +62,7 @@ My interests include Machine Learning, Deep Learning, Computer Vision, NLP, Gene
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ### 📊 Data, Databases & Tools
 
@@ -76,8 +76,6 @@ My interests include Machine Learning, Deep Learning, Computer Vision, NLP, Gene
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
-
-
 
 ## 🚀 Featured Projects
 
@@ -196,13 +194,13 @@ I'm always interested in connecting with developers, engineers, and teams workin
 
 <p align="center">
   <a href="https://jaber-portfolio.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-42B8A5?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-42B8A5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/md-abdullah-al-jaber-699a1a266/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-8996A5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-8996A5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:jaber15-4458@diu.edu.bd">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-42B8A5?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-42B8A5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -215,4 +213,3 @@ I'm always interested in connecting with developers, engineers, and teams workin
   <br/>
   <sub>Thanks for visiting my profile! ✨</sub>
 </p>
-
